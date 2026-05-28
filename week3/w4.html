@@ -1,0 +1,113 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #e6cfc9;
+    }
+    .container {
+        width: 600px;
+        margin: auto;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    label {
+        display: inline-block;
+        width: 150px;
+        margin-bottom: 10px;
+    }
+    input, select, textarea {
+        padding: 5px;
+        margin-bottom: 10px;
+        width: 250px;
+    }
+    .inline {
+        width: auto;
+    }
+    textarea {
+        width: 250px;
+        height: 80px;
+    }
+    .btn {
+        display: block;
+        margin: 20px auto;
+        padding: 8px 15px;
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h1>Student Registration Form</h1>
+
+    <form>
+        <label>Roll no. :</label>
+        <input type="text"><br>
+
+        <label>Student name :</label>
+        <input type="text" placeholder="First Name">
+        -
+        <input type="text" placeholder="Last Name"><br>
+
+        <label>Father's name :</label>
+        <input type="text"><br>
+
+        <label>Date of birth :</label>
+        <input type="text" placeholder="Day" class="inline" style="width:60px;">
+        -
+        <input type="text" placeholder="Month" class="inline" style="width:60px;">
+        -
+        <input type="text" placeholder="Year" class="inline" style="width:80px;">
+        (DD-MM-YYYY)<br>
+
+        <label>Mobile no. :</label>
+        <input type="text" value="+91" class="inline" style="width:50px;">
+        -
+        <input type="text" class="inline" style="width:180px;"><br>
+
+        <label>Email id :</label>
+        <input type="email"><br>
+
+        <label>Password :</label>
+        <input type="password"><br>
+
+        <label>Gender :</label>
+        <input type="radio" name="gender" class="inline"> Male
+        <input type="radio" name="gender" class="inline"> Female<br>
+
+        <label>Department :</label>
+        <input type="checkbox" class="inline"> CSE
+        <input type="checkbox" class="inline"> IT
+        <input type="checkbox" class="inline"> ECE
+        <input type="checkbox" class="inline"> Civil
+        <input type="checkbox" class="inline"> Mech<br>
+
+        <label>Course :</label>
+        <select>
+            <option>---------------- Select Current Course ----------------</option>
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select><br>
+
+        <label>Student photo :</label>
+        <input type="file"><br>
+
+        <label>City :</label>
+        <input type="text"><br>
+
+        <label>Address :</label>
+        <textarea></textarea><br>
+
+        <button type="submit" class="btn">Register</button>
+    </form>
+</div>
+</body>
+</html>
